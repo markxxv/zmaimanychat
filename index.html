@@ -94,12 +94,12 @@ i.ti{font-size:25px;line-height:1;display:inline-flex;font-weight:400}
 .service .icon{width:42px;height:42px;display:grid;place-items:center;background:white;border-radius:12px;color:var(--blue);margin-bottom:5px}
 .service h3{font-size:21px;letter-spacing:-.035em}
 .service p{font-size:14px;line-height:1.55}
-.network-section{padding:0 0 78px}
-.network-section .section-head{margin-bottom:25px}
-.network-panel{background:#eff2f8;border-radius:26px;padding:24px 20px;position:relative;overflow:hidden}
-.network-svg{display:block;width:100%;height:auto;font-family:Inter,Arial,sans-serif;overflow:visible}
+.network-section{padding:0 0 70px}
+.network-section .section-head{margin-bottom:12px}
+.network-panel{padding:0;position:relative;background:transparent}
+.network-svg{display:block;width:100%;height:auto;font-family:Manrope,Inter,Arial,sans-serif;overflow:visible}
 .network-mobile{display:none}
-.network-pulse{stroke-dasharray:6 94;stroke-dashoffset:100;animation:network-flow 3.2s linear infinite}
+.network-pulse{stroke-dasharray:3 97;stroke-dashoffset:100;animation:network-flow 3.9s linear infinite}
 @keyframes network-flow{0%{stroke-dashoffset:100;opacity:0}10%{opacity:1}82%{opacity:1}100%{stroke-dashoffset:0;opacity:0}}
 .related-services{margin-top:24px}
 .related-services p{font-size:14px;color:#c0c5d0;margin:0 0 10px}
@@ -107,8 +107,8 @@ i.ti{font-size:25px;line-height:1;display:inline-flex;font-weight:400}
 .related-links a{display:inline-flex;align-items:center;gap:7px;background:#282c36;color:#e3eaff;font-size:13px;font-weight:600;padding:10px 12px;border-radius:10px;transition:background .18s}
 .related-links a:hover{background:#354366}
 .related-links i{font-size:16px;color:#aabaff}
-@media(max-width:900px){.network-panel{padding:20px 14px}.network-desktop{display:none}.network-mobile{display:block;max-width:400px;margin:0 auto}.network-section{padding-bottom:58px}}
-@media(max-width:400px){.network-panel{padding:13px 10px;border-radius:19px}.network-section .section-head{margin-bottom:19px}}
+@media(max-width:900px){.network-desktop{display:none}.network-mobile{display:block;max-width:420px;margin:0 auto}.network-section{padding-bottom:58px}}
+@media(max-width:400px){.network-section .section-head{margin-bottom:8px}.network-panel{padding:0}}
 @media(prefers-reduced-motion:reduce){.network-pulse{animation:none;display:none}}
 .diagram-section{background:var(--dark);color:white}
 .diagram-layout{display:grid;grid-template-columns:.73fr 1.27fr;gap:64px;align-items:center}
@@ -381,150 +381,179 @@ details p{font-size:15px;padding:0 20px 19px}
   <div class="wrap">
     <div class="section-head center"><h2 id="network-title">Все обращения в одной системе</h2></div>
     <div class="network-panel">
-      <svg class="network-svg network-desktop" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-label="Обращения из сайта, Instagram, Facebook, TikTok, WhatsApp, Telegram, рекламы и QR-кодов поступают в одну систему с контактами, диалогами и сделками.">
+      <svg class="network-svg network-desktop" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-label="Обращения из сайта, социальных сетей, мессенджеров, рекламы и QR-кодов поступают в единую систему контактов, диалогов и сделок.">
 <defs>
-  <linearGradient id="network-gradient-desktop" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#294aa8"/><stop offset="1" stop-color="#182e76"/></linearGradient>
-  <marker id="network-arrow-desktop" markerWidth="7" markerHeight="7" refX="5.6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 5.5 3.5 1 6" fill="none" stroke="#7186c9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
-  <symbol id="network-web-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></g></symbol>
-  <symbol id="network-camera-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
-  <symbol id="network-chat-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5c0 4.1-3.6 7.5-8 7.5a9.5 9.5 0 0 1-3-.5L4 21l1.2-4.1A7.2 7.2 0 0 1 4 11.5C4 7.4 7.6 4 12 4s8 3.4 8 7.5Z"/><path d="M8 11.5h8M8 8.5h4"/></g></symbol>
-  <symbol id="network-video-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18.2" rx="3" ry="2.3"/><ellipse cx="17" cy="16.2" rx="3" ry="2.3"/></g></symbol>
-  <symbol id="network-phone-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-8.5 8.5c-1.6 0-3-.4-4.3-1.1L3 21l1.5-4.8A8.5 8.5 0 1 1 20.5 12Z"/><path d="M8.2 8.1c.5-1 1-.9 1.4-.2l1 1.7c.2.4-.1.8-.6 1.2 1 1.8 2 2.8 3.8 3.8.4-.5.8-.8 1.2-.6l1.7 1c.7.4.8.9-.2 1.4-2.6.9-8.2-4.7-8.3-8.3Z"/></g></symbol>
-  <symbol id="network-plane-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-8-4 18-5-7-4 4 1-6-6-1Z"/><path d="m9 12 12-9"/></g></symbol>
-  <symbol id="network-ads-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4l4 2h3l8 4V4l-8 4H7l-4 2ZM7 16l2 5h3l-2-5M21 9v6"/></g></symbol>
-  <symbol id="network-qr-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v4h-3M14 21h7v-1"/></g></symbol>
-  <symbol id="network-hub-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11M12 13h6M12 16h4"/></g></symbol>
+
+  <linearGradient id="orb-core-desktop" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#3456b5"/><stop offset="1" stop-color="#172c6e"/></linearGradient>
+  <marker id="orb-arrow-desktop" markerWidth="7" markerHeight="7" refX="5.6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 5.5 3.5 1 6" fill="none" stroke="#7f93c7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <symbol id="orb-web-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></g></symbol>
+  <symbol id="orb-camera-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+  <symbol id="orb-chat-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5c0 4.1-3.6 7.5-8 7.5a9.5 9.5 0 0 1-3-.5L4 21l1.2-4.1A7.2 7.2 0 0 1 4 11.5C4 7.4 7.6 4 12 4s8 3.4 8 7.5Z"/><path d="M8 11.5h8M8 8.5h4"/></g></symbol>
+  <symbol id="orb-video-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18.2" rx="3" ry="2.3"/><ellipse cx="17" cy="16.2" rx="3" ry="2.3"/></g></symbol>
+  <symbol id="orb-phone-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-8.5 8.5c-1.6 0-3-.4-4.3-1.1L3 21l1.5-4.8A8.5 8.5 0 1 1 20.5 12Z"/><path d="M8.2 8.1c.5-1 1-.9 1.4-.2l1 1.7c.2.4-.1.8-.6 1.2 1 1.8 2 2.8 3.8 3.8.4-.5.8-.8 1.2-.6l1.7 1c.7.4.8.9-.2 1.4-2.6.9-8.2-4.7-8.3-8.3Z"/></g></symbol>
+  <symbol id="orb-plane-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-8-4 18-5-7-4 4 1-6-6-1Z"/><path d="m9 12 12-9"/></g></symbol>
+  <symbol id="orb-ads-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4l4 2h3l8 4V4l-8 4H7l-4 2ZM7 16l2 5h3l-2-5M21 9v6"/></g></symbol>
+  <symbol id="orb-qr-desktop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v4h-3M14 21h7v-1"/></g></symbol>
 </defs>
-<path d="M235 48 C 310 48, 350 129, 418 129" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M235 48 C 310 48, 350 129, 418 129" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-0.3s"/><path d="M885 48 C 810 48, 770 129, 702 129" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M885 48 C 810 48, 770 129, 702 129" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-0.9s"/><path d="M235 136 C 310 136, 350 164, 418 164" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M235 136 C 310 136, 350 164, 418 164" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-0.78s"/><path d="M885 136 C 810 136, 770 164, 702 164" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M885 136 C 810 136, 770 164, 702 164" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-1.33s"/><path d="M235 224 C 310 224, 350 199, 418 199" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M235 224 C 310 224, 350 199, 418 199" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-1.26s"/><path d="M885 224 C 810 224, 770 199, 702 199" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M885 224 C 810 224, 770 199, 702 199" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-1.76s"/><path d="M235 312 C 310 312, 350 234, 418 234" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M235 312 C 310 312, 350 234, 418 234" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-1.74s"/><path d="M885 312 C 810 312, 770 234, 702 234" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-desktop)"/>
-<path class="network-pulse" d="M885 312 C 810 312, 770 234, 702 234" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-2.19s"/>
+<g><path d="M300 43 C 391 43, 451 78, 490 103" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M300 43 C 391 43, 451 78, 490 103" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-0.41s"/>
+<path d="M145 108 C 276 108, 388 113, 458 151" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M145 108 C 276 108, 388 113, 458 151" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-0.82s"/>
+<path d="M145 257 C 276 257, 388 252, 458 213" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M145 257 C 276 257, 388 252, 458 213" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-1.23s"/>
+<path d="M300 322 C 391 322, 451 287, 490 261" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M300 322 C 391 322, 451 287, 490 261" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-1.64s"/>
+<path d="M820 43 C 729 43, 669 78, 630 103" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M820 43 C 729 43, 669 78, 630 103" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-2.05s"/>
+<path d="M975 108 C 844 108, 732 113, 662 151" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M975 108 C 844 108, 732 113, 662 151" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-2.46s"/>
+<path d="M975 257 C 844 257, 732 252, 662 213" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M975 257 C 844 257, 732 252, 662 213" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-2.8699999999999997s"/>
+<path d="M820 322 C 729 322, 669 287, 630 261" fill="none" stroke="#a9b8de" stroke-width="1.55" stroke-linecap="round" marker-end="url(#orb-arrow-desktop)"/>
+<path class="network-pulse" d="M820 322 C 729 322, 669 287, 630 261" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-3.28s"/></g>
 <g>
-  <rect x="30" y="15" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="43" y="27" width="42" height="42" rx="12" fill="#e9eefc"/>
-  <use href="#network-web-desktop" x="53" y="37" width="22" height="22" style="color:#3757a9"/>
-  <text x="97" y="48" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">Сайт</text>
-</g><g>
-  <rect x="885" y="15" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="898" y="27" width="42" height="42" rx="12" fill="#e4f6ea"/>
-  <use href="#network-phone-desktop" x="908" y="37" width="22" height="22" style="color:#16954b"/>
-  <text x="952" y="48" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">WhatsApp</text>
-</g><g>
-  <rect x="30" y="103" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="43" y="115" width="42" height="42" rx="12" fill="#fbeaf3"/>
-  <use href="#network-camera-desktop" x="53" y="125" width="22" height="22" style="color:#bd387c"/>
-  <text x="97" y="136" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">Instagram</text>
-</g><g>
-  <rect x="885" y="103" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="898" y="115" width="42" height="42" rx="12" fill="#e6f4fd"/>
-  <use href="#network-plane-desktop" x="908" y="125" width="22" height="22" style="color:#218abc"/>
-  <text x="952" y="136" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">Telegram</text>
-</g><g>
-  <rect x="30" y="191" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="43" y="203" width="42" height="42" rx="12" fill="#e9f0fe"/>
-  <use href="#network-chat-desktop" x="53" y="213" width="22" height="22" style="color:#2b63c7"/>
-  <text x="97" y="224" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">Facebook</text>
-</g><g>
-  <rect x="885" y="191" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="898" y="203" width="42" height="42" rx="12" fill="#fff0e3"/>
-  <use href="#network-ads-desktop" x="908" y="213" width="22" height="22" style="color:#c56f24"/>
-  <text x="952" y="224" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">Реклама</text>
-</g><g>
-  <rect x="30" y="279" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="43" y="291" width="42" height="42" rx="12" fill="#eef0f3"/>
-  <use href="#network-video-desktop" x="53" y="301" width="22" height="22" style="color:#1e2732"/>
-  <text x="97" y="312" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">TikTok</text>
-</g><g>
-  <rect x="885" y="279" width="205" height="66" rx="15" fill="#fff"/>
-  <rect x="898" y="291" width="42" height="42" rx="12" fill="#e9eefc"/>
-  <use href="#network-qr-desktop" x="908" y="301" width="22" height="22" style="color:#3757a9"/>
-  <text x="952" y="312" dominant-baseline="middle" fill="#192130" font-size="16" font-weight="600">QR-коды</text>
+
+  <circle cx="560" cy="182" r="109" fill="none" stroke="#d7e0f5" stroke-width="1"/>
+  <circle cx="560" cy="182" r="102" fill="#eaf0ff"/>
+  <circle cx="560" cy="182" r="96" fill="url(#orb-core-desktop)"/>
+  <circle cx="560" cy="182" r="92" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+  <g transform="translate(560 134)" fill="none" stroke="#e9efff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="0" r="4.5" fill="#e9efff" stroke="none"/>
+    <path d="M-13 0H-5M13 0H5M0-13V-5M0 13V5"/>
+    <circle cx="-14" cy="0" r="2"/><circle cx="14" cy="0" r="2"/><circle cx="0" cy="-14" r="2"/><circle cx="0" cy="14" r="2"/>
+  </g>
+  <text x="560" y="174" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700" letter-spacing="-.35">Единая</text>
+  <text x="560" y="200" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700" letter-spacing="-.35">система</text>
+  <text x="560" y="223" text-anchor="middle" fill="#d5dfff" font-size="12" font-weight="500">Контакты · Диалоги</text>
+  <text x="560" y="238" text-anchor="middle" fill="#d5dfff" font-size="12" font-weight="500">Сделки</text>
 </g>
-<rect x="423" y="76" width="274" height="210" rx="23" fill="url(#network-gradient-desktop)"/>
-<rect x="540" y="94" width="40" height="40" rx="12" fill="#ffffff" fill-opacity=".12"/>
-<use href="#network-hub-desktop" x="550" y="104" width="20" height="20" style="color:#ffffff"/>
-<text x="560" y="158" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">Единая система</text>
-<g fill="#ffffff" fill-opacity=".10">
- <rect x="442" y="176" width="236" height="29" rx="8"/>
- <rect x="442" y="212" width="113" height="30" rx="8"/>
- <rect x="565" y="212" width="113" height="30" rx="8"/>
+<g><g>
+  <circle cx="276" cy="43" r="24" fill="#edf1fc"/>
+  <use href="#orb-web-desktop" x="263.5" y="30.5" width="25" height="25" style="color:#3757a9"/>
+  <text x="241" y="43" dominant-baseline="middle" text-anchor="end" fill="#242a37" font-size="15" font-weight="550">Сайт</text>
 </g>
-<g font-size="12.5" font-weight="500" fill="#e7edff">
- <circle cx="457" cy="190.5" r="3" fill="#91d8b6"/><text x="467" y="195">Входящие обращения</text>
- <text x="498.5" y="231" text-anchor="middle">Контакты</text>
- <text x="621.5" y="231" text-anchor="middle">Сделки</text>
+<g>
+  <circle cx="121" cy="108" r="24" fill="#fcecf3"/>
+  <use href="#orb-camera-desktop" x="108.5" y="95.5" width="25" height="25" style="color:#bd387c"/>
+  <text x="86" y="108" dominant-baseline="middle" text-anchor="end" fill="#242a37" font-size="15" font-weight="550">Instagram</text>
 </g>
-<text x="560" y="266" text-anchor="middle" fill="#c6d4fc" font-size="11.5">История общения и статусы</text>
+<g>
+  <circle cx="121" cy="257" r="24" fill="#eaf1fe"/>
+  <use href="#orb-chat-desktop" x="108.5" y="244.5" width="25" height="25" style="color:#2b63c7"/>
+  <text x="86" y="257" dominant-baseline="middle" text-anchor="end" fill="#242a37" font-size="15" font-weight="550">Facebook</text>
+</g>
+<g>
+  <circle cx="276" cy="322" r="24" fill="#eef0f3"/>
+  <use href="#orb-video-desktop" x="263.5" y="309.5" width="25" height="25" style="color:#1e2732"/>
+  <text x="241" y="322" dominant-baseline="middle" text-anchor="end" fill="#242a37" font-size="15" font-weight="550">TikTok</text>
+</g>
+<g>
+  <circle cx="844" cy="43" r="24" fill="#e8f7ed"/>
+  <use href="#orb-phone-desktop" x="831.5" y="30.5" width="25" height="25" style="color:#16954b"/>
+  <text x="879" y="43" dominant-baseline="middle" text-anchor="start" fill="#242a37" font-size="15" font-weight="550">WhatsApp</text>
+</g>
+<g>
+  <circle cx="999" cy="108" r="24" fill="#e8f5fb"/>
+  <use href="#orb-plane-desktop" x="986.5" y="95.5" width="25" height="25" style="color:#218abc"/>
+  <text x="1034" y="108" dominant-baseline="middle" text-anchor="start" fill="#242a37" font-size="15" font-weight="550">Telegram</text>
+</g>
+<g>
+  <circle cx="999" cy="257" r="24" fill="#fff1e6"/>
+  <use href="#orb-ads-desktop" x="986.5" y="244.5" width="25" height="25" style="color:#b86023"/>
+  <text x="1034" y="257" dominant-baseline="middle" text-anchor="start" fill="#242a37" font-size="15" font-weight="550">Реклама</text>
+</g>
+<g>
+  <circle cx="844" cy="322" r="24" fill="#edf1fc"/>
+  <use href="#orb-qr-desktop" x="831.5" y="309.5" width="25" height="25" style="color:#3757a9"/>
+  <text x="879" y="322" dominant-baseline="middle" text-anchor="start" fill="#242a37" font-size="15" font-weight="550">QR-коды</text>
+</g></g>
 </svg>
-      <svg class="network-svg network-mobile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 335" role="img" aria-label="Обращения из сайта, социальных сетей, мессенджеров, рекламы и QR-кодов поступают в единую систему.">
+      <svg class="network-svg network-mobile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 391" role="img" aria-label="Обращения из сайта, социальных сетей, мессенджеров, рекламы и QR-кодов поступают в единую систему контактов, диалогов и сделок.">
 <defs>
-  <linearGradient id="network-gradient-mobile" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#294aa8"/><stop offset="1" stop-color="#182e76"/></linearGradient>
-  <marker id="network-arrow-mobile" markerWidth="7" markerHeight="7" refX="5.6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 5.5 3.5 1 6" fill="none" stroke="#7186c9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
-  <symbol id="network-web-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></g></symbol>
-  <symbol id="network-camera-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
-  <symbol id="network-chat-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5c0 4.1-3.6 7.5-8 7.5a9.5 9.5 0 0 1-3-.5L4 21l1.2-4.1A7.2 7.2 0 0 1 4 11.5C4 7.4 7.6 4 12 4s8 3.4 8 7.5Z"/><path d="M8 11.5h8M8 8.5h4"/></g></symbol>
-  <symbol id="network-video-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18.2" rx="3" ry="2.3"/><ellipse cx="17" cy="16.2" rx="3" ry="2.3"/></g></symbol>
-  <symbol id="network-phone-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-8.5 8.5c-1.6 0-3-.4-4.3-1.1L3 21l1.5-4.8A8.5 8.5 0 1 1 20.5 12Z"/><path d="M8.2 8.1c.5-1 1-.9 1.4-.2l1 1.7c.2.4-.1.8-.6 1.2 1 1.8 2 2.8 3.8 3.8.4-.5.8-.8 1.2-.6l1.7 1c.7.4.8.9-.2 1.4-2.6.9-8.2-4.7-8.3-8.3Z"/></g></symbol>
-  <symbol id="network-plane-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-8-4 18-5-7-4 4 1-6-6-1Z"/><path d="m9 12 12-9"/></g></symbol>
-  <symbol id="network-ads-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4l4 2h3l8 4V4l-8 4H7l-4 2ZM7 16l2 5h3l-2-5M21 9v6"/></g></symbol>
-  <symbol id="network-qr-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v4h-3M14 21h7v-1"/></g></symbol>
-  <symbol id="network-hub-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11M12 13h6M12 16h4"/></g></symbol>
+
+  <linearGradient id="orb-core-mobile" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#3456b5"/><stop offset="1" stop-color="#172c6e"/></linearGradient>
+  <marker id="orb-arrow-mobile" markerWidth="7" markerHeight="7" refX="5.6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 5.5 3.5 1 6" fill="none" stroke="#7f93c7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <symbol id="orb-web-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></g></symbol>
+  <symbol id="orb-camera-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+  <symbol id="orb-chat-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5c0 4.1-3.6 7.5-8 7.5a9.5 9.5 0 0 1-3-.5L4 21l1.2-4.1A7.2 7.2 0 0 1 4 11.5C4 7.4 7.6 4 12 4s8 3.4 8 7.5Z"/><path d="M8 11.5h8M8 8.5h4"/></g></symbol>
+  <symbol id="orb-video-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18.2" rx="3" ry="2.3"/><ellipse cx="17" cy="16.2" rx="3" ry="2.3"/></g></symbol>
+  <symbol id="orb-phone-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-8.5 8.5c-1.6 0-3-.4-4.3-1.1L3 21l1.5-4.8A8.5 8.5 0 1 1 20.5 12Z"/><path d="M8.2 8.1c.5-1 1-.9 1.4-.2l1 1.7c.2.4-.1.8-.6 1.2 1 1.8 2 2.8 3.8 3.8.4-.5.8-.8 1.2-.6l1.7 1c.7.4.8.9-.2 1.4-2.6.9-8.2-4.7-8.3-8.3Z"/></g></symbol>
+  <symbol id="orb-plane-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-8-4 18-5-7-4 4 1-6-6-1Z"/><path d="m9 12 12-9"/></g></symbol>
+  <symbol id="orb-ads-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4l4 2h3l8 4V4l-8 4H7l-4 2ZM7 16l2 5h3l-2-5M21 9v6"/></g></symbol>
+  <symbol id="orb-qr-mobile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v4h-3M14 21h7v-1"/></g></symbol>
 </defs>
-<path d="M160 19 V226" stroke="#b3bfde" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M148 19 H160 H172" stroke="#b3bfde" stroke-width="1.8" fill="none"/><circle cx="160" cy="19" r="2.5" fill="#7186c9"/><path d="M148 68 H160 H172" stroke="#b3bfde" stroke-width="1.8" fill="none"/><circle cx="160" cy="68" r="2.5" fill="#7186c9"/><path d="M148 117 H160 H172" stroke="#b3bfde" stroke-width="1.8" fill="none"/><circle cx="160" cy="117" r="2.5" fill="#7186c9"/><path d="M148 166 H160 H172" stroke="#b3bfde" stroke-width="1.8" fill="none"/><circle cx="160" cy="166" r="2.5" fill="#7186c9"/><path d="M160 167 V226" fill="none" stroke="#b3bfde" stroke-width="2" stroke-linecap="round" marker-end="url(#network-arrow-mobile)"/>
-<path class="network-pulse" d="M160 167 V226" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.7" stroke-linecap="round" style="animation-delay:-0.5s"/>
+<g><path d="M116 71 C 127 92, 139 108, 149 126" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M116 71 C 127 92, 139 108, 149 126" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-0.41s"/>
+<path d="M244 71 C 233 92, 221 108, 211 126" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M244 71 C 233 92, 221 108, 211 126" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-0.82s"/>
+<path d="M62 132 C 80 135, 95 153, 102 171" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M62 132 C 80 135, 95 153, 102 171" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-1.23s"/>
+<path d="M298 132 C 280 135, 265 153, 258 171" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M298 132 C 280 135, 265 153, 258 171" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-1.64s"/>
+<path d="M62 267 C 80 264, 95 247, 102 229" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M62 267 C 80 264, 95 247, 102 229" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-2.05s"/>
+<path d="M298 267 C 280 264, 265 247, 258 229" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M298 267 C 280 264, 265 247, 258 229" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-2.46s"/>
+<path d="M116 331 C 127 310, 139 294, 149 275" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M116 331 C 127 310, 139 294, 149 275" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-2.8699999999999997s"/>
+<path d="M244 331 C 233 310, 221 294, 211 275" fill="none" stroke="#a9b8de" stroke-width="1.25" stroke-linecap="round" marker-end="url(#orb-arrow-mobile)"/>
+<path class="network-pulse" d="M244 331 C 233 310, 221 294, 211 275" pathLength="100" fill="none" stroke="#3158ba" stroke-width="2.3" stroke-linecap="round" style="animation-delay:-3.28s"/></g>
 <g>
-  <rect x="0" y="0" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="7" y="6" width="26" height="26" rx="7" fill="#e9eefc"/>
-  <use href="#network-web-mobile" x="12" y="11" width="16" height="16" style="color:#3757a9"/>
-  <text x="41" y="19" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">Сайт</text>
-</g><g>
-  <rect x="172" y="0" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="179" y="6" width="26" height="26" rx="7" fill="#e4f6ea"/>
-  <use href="#network-phone-mobile" x="184" y="11" width="16" height="16" style="color:#16954b"/>
-  <text x="213" y="19" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">WhatsApp</text>
-</g><g>
-  <rect x="0" y="49" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="7" y="55" width="26" height="26" rx="7" fill="#fbeaf3"/>
-  <use href="#network-camera-mobile" x="12" y="60" width="16" height="16" style="color:#bd387c"/>
-  <text x="41" y="68" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">Instagram</text>
-</g><g>
-  <rect x="172" y="49" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="179" y="55" width="26" height="26" rx="7" fill="#e6f4fd"/>
-  <use href="#network-plane-mobile" x="184" y="60" width="16" height="16" style="color:#218abc"/>
-  <text x="213" y="68" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">Telegram</text>
-</g><g>
-  <rect x="0" y="98" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="7" y="104" width="26" height="26" rx="7" fill="#e9f0fe"/>
-  <use href="#network-chat-mobile" x="12" y="109" width="16" height="16" style="color:#2b63c7"/>
-  <text x="41" y="117" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">Facebook</text>
-</g><g>
-  <rect x="172" y="98" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="179" y="104" width="26" height="26" rx="7" fill="#fff0e3"/>
-  <use href="#network-ads-mobile" x="184" y="109" width="16" height="16" style="color:#c56f24"/>
-  <text x="213" y="117" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">Реклама</text>
-</g><g>
-  <rect x="0" y="147" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="7" y="153" width="26" height="26" rx="7" fill="#eef0f3"/>
-  <use href="#network-video-mobile" x="12" y="158" width="16" height="16" style="color:#1e2732"/>
-  <text x="41" y="166" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">TikTok</text>
-</g><g>
-  <rect x="172" y="147" width="148" height="38" rx="10" fill="#fff"/>
-  <rect x="179" y="153" width="26" height="26" rx="7" fill="#e9eefc"/>
-  <use href="#network-qr-mobile" x="184" y="158" width="16" height="16" style="color:#3757a9"/>
-  <text x="213" y="166" dominant-baseline="middle" fill="#192130" font-size="13" font-weight="600">QR-коды</text>
+
+  <circle cx="180" cy="200" r="83" fill="none" stroke="#d7e0f5" stroke-width="1"/>
+  <circle cx="180" cy="200" r="76" fill="#eaf0ff"/>
+  <circle cx="180" cy="200" r="70" fill="url(#orb-core-mobile)"/>
+  <circle cx="180" cy="200" r="66" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+  <g transform="translate(180 164)" fill="none" stroke="#e9efff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="0" r="3.5" fill="#e9efff" stroke="none"/>
+    <path d="M-13 0H-5M13 0H5M0-13V-5M0 13V5"/>
+    <circle cx="-14" cy="0" r="2"/><circle cx="14" cy="0" r="2"/><circle cx="0" cy="-14" r="2"/><circle cx="0" cy="14" r="2"/>
+  </g>
+  <text x="180" y="196" text-anchor="middle" fill="#ffffff" font-size="17.5" font-weight="700" letter-spacing="-.35">Единая</text>
+  <text x="180" y="215" text-anchor="middle" fill="#ffffff" font-size="17.5" font-weight="700" letter-spacing="-.35">система</text>
+  <text x="180" y="233" text-anchor="middle" fill="#d5dfff" font-size="10.5" font-weight="500">Контакты · Диалоги</text>
+  <text x="180" y="246" text-anchor="middle" fill="#d5dfff" font-size="10.5" font-weight="500">Сделки</text>
 </g>
-<rect x="16" y="233" width="288" height="102" rx="16" fill="url(#network-gradient-mobile)"/>
-<rect x="29" y="244" width="34" height="34" rx="9" fill="#ffffff" fill-opacity=".12"/>
-<use href="#network-hub-mobile" x="37" y="252" width="18" height="18" style="color:#ffffff"/>
-<text x="73" y="259" fill="#fff" font-size="18" font-weight="700">Единая система</text>
-<text x="73" y="274" fill="#c6d4fc" font-size="10.5">Все входящие обращения</text>
-<g fill="#ffffff" fill-opacity=".10"><rect x="29" y="286" width="125" height="31" rx="7"/><rect x="166" y="286" width="125" height="31" rx="7"/></g>
-<g font-size="12.5" font-weight="500" fill="#e7edff"><text x="91.5" y="305.5" text-anchor="middle">Контакты</text><text x="228.5" y="305.5" text-anchor="middle">Сделки</text></g>
+<g><g>
+  <circle cx="108" cy="53" r="19" fill="#edf1fc"/>
+  <use href="#orb-web-mobile" x="97" y="42" width="22" height="22" style="color:#3757a9"/>
+  <text x="108" y="25"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">Сайт</text>
+</g>
+<g>
+  <circle cx="252" cy="53" r="19" fill="#fff1e6"/>
+  <use href="#orb-ads-mobile" x="241" y="42" width="22" height="22" style="color:#b86023"/>
+  <text x="252" y="25"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">Реклама</text>
+</g>
+<g>
+  <circle cx="43" cy="132" r="19" fill="#fcecf3"/>
+  <use href="#orb-camera-mobile" x="32" y="121" width="22" height="22" style="color:#bd387c"/>
+  <text x="43" y="104"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">Instagram</text>
+</g>
+<g>
+  <circle cx="317" cy="132" r="19" fill="#e8f7ed"/>
+  <use href="#orb-phone-mobile" x="306" y="121" width="22" height="22" style="color:#16954b"/>
+  <text x="317" y="104"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">WhatsApp</text>
+</g>
+<g>
+  <circle cx="43" cy="267" r="19" fill="#eaf1fe"/>
+  <use href="#orb-chat-mobile" x="32" y="256" width="22" height="22" style="color:#2b63c7"/>
+  <text x="43" y="301"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">Facebook</text>
+</g>
+<g>
+  <circle cx="317" cy="267" r="19" fill="#e8f5fb"/>
+  <use href="#orb-plane-mobile" x="306" y="256" width="22" height="22" style="color:#218abc"/>
+  <text x="317" y="301"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">Telegram</text>
+</g>
+<g>
+  <circle cx="108" cy="349" r="19" fill="#eef0f3"/>
+  <use href="#orb-video-mobile" x="97" y="338" width="22" height="22" style="color:#1e2732"/>
+  <text x="108" y="383"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">TikTok</text>
+</g>
+<g>
+  <circle cx="252" cy="349" r="19" fill="#edf1fc"/>
+  <use href="#orb-qr-mobile" x="241" y="338" width="22" height="22" style="color:#3757a9"/>
+  <text x="252" y="383"  text-anchor="middle" fill="#242a37" font-size="13.5" font-weight="550">QR-коды</text>
+</g></g>
 </svg>
     </div>
   </div>
