@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автоматизация бизнеса и AI-поддержка в Европе | Zaltsman Media</title>
+<meta name="description" content="Внедряем AI-ассистентов, автоматизируем продажи, поддержку, CRM и уведомления для русскоязычного бизнеса в Европе. Интеграции WhatsApp, Instagram, Telegram и сайтов.">
+<!-- Предпросмотр GitHub Pages. Перед публикацией на основном сайте заменить noindex на index и добавить canonical на постоянный URL. -->
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#203b93">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Zaltsman Media">
+<meta property="og:title" content="Автоматизация бизнеса и AI-поддержка в Европе">
+<meta property="og:description" content="Автоматизируем продажи, обслуживание клиентов, маркетинг и работу CRM. Для русскоязычных компаний в Европе.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.34.1/dist/tabler-icons.min.css">
+<style>
+:root{--blue:#203b93;--blue-deep:#192e76;--ink:#13151a;--muted:#60636b;--gray:#f1f2f4;--white:#fff;--dark:#161719;--panel:#222428;--accent:#a9bafa;--radius:22px;--content:1280px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:#fff;font-family:Inter,Arial,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+button,a{-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #8199ff;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Manrope,Inter,Arial,sans-serif;line-height:1.18;letter-spacing:-.035em;font-weight:700}
+h1{font-size:54px}
+h2{font-size:40px}
+h3{font-size:22px}
+p{color:var(--muted)}
+i.ti{font-size:25px;line-height:1;display:inline-flex;font-weight:400}
+.wrap{width:min(calc(100% - 64px),var(--content));margin:0 auto}
+.section{padding:90px 0}
+.section-head{max-width:780px;margin-bottom:32px}
+.section-head p{font-size:17px;margin-top:12px}
+.center{text-align:center;margin-inline:auto}
+.hero{background:var(--blue);color:#fff;overflow:hidden}
+.header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0}
+.brand{font-family:Manrope,Arial,sans-serif;font-size:27px;font-weight:800;letter-spacing:-.055em;white-space:nowrap;line-height:1;display:flex;align-items:start;gap:7px}
+.brand small{font-size:12px;letter-spacing:.015em;font-weight:700;margin:3px 0 0;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:27px;font-size:14px;color:#e3e9ff}
+.nav a:hover,.footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.nav-contact{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#e3e9ff}
+.nav-contact i{font-size:18px}
+.hero-inner{display:grid;grid-template-columns:1.13fr .87fr;align-items:center;gap:42px;padding:82px 0 94px}
+.hero-copy{max-width:720px}
+.hero-copy p{color:#e0e6ff;font-size:19px;max-width:680px;margin-top:23px}
+.geography{color:#c1d0ff;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px;margin-bottom:15px}
+.geography i{font-size:18px}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:28px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:9px 10px 9px 22px;min-height:54px;font-weight:600;font-size:15px;border-radius:100px;background:#fff;color:var(--blue-deep);transition:transform .18s,background .18s}
+.button:hover{transform:translateY(-2px);background:#e8edff}
+.button .circle{width:37px;height:37px;background:var(--blue);color:#fff;border-radius:50%;display:grid;place-items:center}
+.button i{font-size:18px}
+.button.secondary{color:#fff;background:#ffffff1a;padding:15px 20px}
+.button.secondary:hover{background:#ffffff28}
+.hero-demo{position:relative;max-width:510px;justify-self:end;width:100%;isolation:isolate;padding:15px 15px 15px 0}
+.hero-demo::before{content:"";position:absolute;inset:-1% -3% -1% 7%;border-radius:50%;background:radial-gradient(ellipse,#758cf245 0%,transparent 68%);z-index:-1}
+.demo-window{background:#fff;color:var(--ink);border-radius:24px;padding:19px;box-shadow:0 24px 70px #0e1c5d54}
+.demo-top{display:flex;align-items:center;gap:11px;padding-bottom:15px;border-bottom:1px solid #eceef2}
+.demo-icon{width:43px;height:43px;background:#e8f8ed;color:#15964b;border-radius:14px;display:grid;place-items:center}
+.demo-icon i{font-size:26px}
+.demo-top strong{font-size:15px;display:block}
+.demo-top small{font-size:12px;color:#727b84;display:block}
+.demo-status{margin-left:auto;display:flex;align-items:center;gap:6px;color:#277650;font-size:11px;white-space:nowrap}
+.dot{width:7px;height:7px;background:#36b776;border-radius:50%;display:inline-block}
+.chat{display:flex;flex-direction:column;gap:8px; padding:16px 0}
+.bubble{font-size:14px;line-height:1.42;padding:11px 13px;background:#f0f2f5;border-radius:13px 13px 13px 3px;max-width:88%;align-self:start}
+.bubble.ai{background:#e5edff;border-radius:13px 13px 3px 13px;align-self:end}
+.demo-event{background:#14171d;color:white;padding:13px 14px;border-radius:15px;display:flex;gap:12px;align-items:center;box-shadow:0 13px 20px #00000019}
+.demo-event i{font-size:22px;color:#a8bbff}
+.demo-event div{min-width:0}
+.demo-event strong{font-size:13px;display:block}
+.demo-event span{font-size:11px;color:#aeb8c9;display:block;margin-top:3px}
+.demo-event .done{margin-left:auto;color:#7be59e;font-size:20px;flex-shrink:0}
+.demo-caption{padding:9px 2px 0;color:#dce4ff;font-size:12px;text-align:right}
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.service{background:var(--gray);border-radius:var(--radius);padding:24px;min-width:0;display:flex;flex-direction:column;gap:11px}
+.service .icon{width:42px;height:42px;display:grid;place-items:center;background:white;border-radius:12px;color:var(--blue);margin-bottom:5px}
+.service h3{font-size:21px;letter-spacing:-.035em}
+.service p{font-size:14px;line-height:1.55}
+.diagram-section{background:var(--dark);color:white}
+.diagram-layout{display:grid;grid-template-columns:.73fr 1.27fr;gap:64px;align-items:center}
+.diagram-intro p{color:#b4b8c2;font-size:17px;margin-top:17px;max-width:510px}
+.diagram-intro .example{background:#282a30;border-radius:16px;padding:19px;margin-top:28px}
+.example strong{font-size:15px}
+.example p{font-size:14px;margin-top:6px;color:#c0c5d0}
+.diagram{background:#202124;border-radius:26px;padding:24px;display:flex;flex-direction:column;gap:0;min-width:0}
+.layer{padding:20px 16px;border-radius:16px;text-align:center;background:#2c2e33}
+.layer h3,.engine h3{font-size:19px;letter-spacing:-.025em}
+.layer p,.engine p{font-size:13px;color:#b9beca;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#ffffff09;color:#e0e2e8;padding:6px 9px;border-radius:7px;font-size:12px;line-height:1.25}
+.chip i{font-size:15px}
+.connector{height:28px;display:flex;align-items:center;justify-content:center;color:#8f98ab}
+.connector i,.connector span{font-size:21px;line-height:1}
+.engine{background:var(--blue);color:#fff;border-radius:16px;padding:17px;text-align:center;display:grid;justify-items:center;gap:5px}
+.engine p{color:#e2e9ff;margin-top:0}
+.engine i{font-size:25px}
+.systems{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.system{min-width:0;display:flex;align-items:center;gap:10px;background:#131417;border-radius:12px;padding:15px 11px;font-size:13px;line-height:1.3;font-weight:500}
+.system i{color:#aabaff;font-size:22px;flex:none}
+.system span{overflow-wrap:normal;hyphens:manual}
+.examples{background:#f5f6f7}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tab{border:0;background:#e5e7eb;color:#424650;cursor:pointer;padding:12px 19px;border-radius:100px;white-space:nowrap;font-size:14px;font-weight:600;transition:background .2s,color .2s}
+.tab[aria-selected="true"]{background:var(--blue);color:#fff}
+.tab:hover{background:#d9def0}
+.tab[aria-selected="true"]:hover{background:var(--blue-deep)}
+.tabpanel{background:#fff;border-radius:24px;padding:30px}
+.tabpanel[hidden]{display:none}
+.tabpanel+.tabpanel{margin-top:12px}
+.scenario-head{display:flex;align-items:flex-start;justify-content:space-between;gap:30px;margin-bottom:25px}
+.scenario-head h3{font-size:27px;max-width:550px}
+.scenario-head p{font-size:15px;max-width:415px}
+.flow{display:grid;grid-template-columns:1fr 30px 1fr 30px 1fr;align-items:stretch;gap:6px}
+.flow-step{border-radius:14px;padding:20px;background:#f1f3f6;min-width:0}
+.flow-step:last-child{background:#e9eefc}
+.flow-step i{color:var(--blue);font-size:26px}
+.flow-step strong{display:block;font-size:15px;margin-top:12px}
+.flow-step p{font-size:14px;margin-top:7px}
+.flow-arrow{display:grid;place-items:center;color:#858ca0}
+.flow-arrow i{font-size:23px}
+.scenario-result{display:flex;gap:10px;align-items:center;font-size:14px;color:#333d56;margin-top:18px}
+.scenario-result i{color:var(--blue);font-size:19px}
+.process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.process-card{background:var(--gray);border-radius:var(--radius);padding:23px}
+.process-card .step{color:var(--blue);font-size:13px;font-weight:700;margin-bottom:13px;display:block}
+.process-card h3{font-size:21px}
+.process-card p{font-size:14px;margin-top:10px}
+.result{font-size:13px;font-weight:600;color:#313c58;margin-top:15px;display:block}
+.expertise{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start;background:#eef0f4;border-radius:24px;padding:32px;margin-top:26px}
+.expertise h3{font-size:27px}
+.expertise p{font-size:15px;margin-top:12px}
+.expertise-list{display:grid;gap:7px}
+.expertise-list a{background:#fff;border-radius:12px;padding:15px 14px;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.expertise-list a:hover{background:#e4e9fc}
+.expertise-list i{font-size:19px;color:var(--blue)}
+.faq-section{background:#f5f6f7}
+.faq-layout{display:grid;grid-template-columns:.65fr 1.35fr;gap:55px;align-items:start}
+.faq-layout .section-head{margin:0}
+.faq{display:grid;gap:9px}
+details{border-radius:14px;background:#fff;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;font-weight:400;line-height:1;color:var(--blue);flex:none}
+details[open] summary::after{content:"−"}
+details p{font-size:15px;padding:0 20px 19px}
+.contact{background:var(--blue);color:#fff;padding:62px 0}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.contact p{color:#dfe7ff;margin-top:13px;font-size:17px;max-width:600px}
+.contact-links{display:grid;gap:10px;justify-self:end;width:100%;max-width:410px}
+.contact-link{background:#ffffff12;border-radius:15px;padding:16px 19px;display:flex;gap:12px;align-items:center}
+.contact-link:hover{background:#ffffff24}
+.contact-link i{font-size:23px}
+.contact-link span{font-size:12px;color:#d6dfff;display:block}
+.contact-link strong{font-size:17px;display:block}
+.contact-link .arrow{margin-left:auto;font-size:18px}
+.footer{background:var(--dark);color:#d7dbe2;padding:25px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:13px;flex-wrap:wrap}
+.footer .brand{font-size:23px;color:#fff}
+.footer .brand small{font-size:10px}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:1050px){
+  h1{font-size:46px}h2{font-size:35px}
+  .wrap{width:min(calc(100% - 48px),var(--content))}
+  .hero-inner{gap:26px;padding:65px 0 75px}
+  .services{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .diagram-layout{gap:30px;grid-template-columns:.8fr 1.2fr}
+  .system{padding:12px 9px;font-size:12px;gap:7px}
+  .system i{font-size:19px}
+  .process{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  h1{font-size:38px;letter-spacing:-.045em}h2{font-size:30px}
+  .wrap{width:calc(100% - 32px)}
+  .section{padding:58px 0}
+  .header{padding:19px 0}.brand{font-size:24px}.brand small{font-size:10px}
+  .nav{display:none}.nav-contact{font-size:12px;gap:5px}.nav-contact i{font-size:16px}
+  .hero-inner{grid-template-columns:1fr;padding:36px 0 44px;gap:25px}
+  .hero-copy p{font-size:16px;margin-top:17px}
+  .geography{font-size:12px;margin-bottom:10px}
+  .actions{margin-top:23px;gap:9px}.button{font-size:14px;min-height:48px;padding:8px 8px 8px 17px}.button .circle{width:32px;height:32px}.button.secondary{padding:13px 15px}
+  .hero-demo{justify-self:center;max-width:500px;padding:0}
+  .demo-window{padding:15px;border-radius:20px}
+  .demo-top{padding-bottom:12px}.chat{padding:12px 0}.bubble{font-size:13px;padding:9px 11px}
+  .section-head{margin-bottom:23px}.section-head p{font-size:15px}
+  .services{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .service{padding:15px;border-radius:16px;gap:8px}.service h3{font-size:17px}.service p{font-size:13px;line-height:1.48}
+  .service .icon{width:37px;height:37px;border-radius:10px;margin-bottom:3px}.service .icon i{font-size:22px}
+  .diagram-layout,.faq-layout,.contact-grid{grid-template-columns:1fr;gap:24px}
+  .diagram-intro p{font-size:15px;margin-top:12px}
+  .diagram-intro .example{margin-top:16px;padding:15px}
+  .diagram{padding:12px;border-radius:20px}
+  .layer,.engine{padding:15px 10px;border-radius:13px}
+  .layer h3,.engine h3{font-size:18px}
+  .chips{gap:5px;margin-top:10px}.chip{font-size:11px;padding:5px 8px}
+  .systems{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .system{font-size:12px;padding:12px 9px}
+  .system i{font-size:20px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin;margin-bottom:10px}
+  .tab{font-size:13px;padding:10px 14px;flex:none}
+  .tabpanel{padding:18px;border-radius:18px}
+  .scenario-head{display:block;margin-bottom:18px}
+  .scenario-head h3{font-size:23px}.scenario-head p{margin-top:8px;font-size:14px}
+  .flow{grid-template-columns:1fr;gap:5px}.flow-step{padding:16px}.flow-step strong{margin-top:8px}.flow-step p{margin-top:5px}
+  .flow-arrow{height:28px}.flow-arrow i{transform:rotate(90deg)}
+  .scenario-result{align-items:flex-start;font-size:13px;margin-top:14px}
+  .process{gap:10px}.process-card{padding:15px;border-radius:16px}
+  .process-card .step{margin-bottom:8px}.process-card h3{font-size:17px}.process-card p{font-size:13px}.result{font-size:12px;margin-top:12px}
+  .expertise{grid-template-columns:1fr;gap:18px;padding:20px;border-radius:19px}
+  .expertise h3{font-size:22px}
+  summary{font-size:15px;padding:15px 16px}details p{font-size:14px;padding:0 16px 16px}
+  .contact{padding:45px 0}.contact p{font-size:15px}
+  .contact-links{justify-self:start;max-width:none}.contact-link strong{font-size:16px}
+  .footer-inner{gap:17px}
+}
+@media(max-width:350px){.wrap{width:calc(100% - 24px)}h1{font-size:33px}.service{padding:12px}.service h3{font-size:16px}.service p{font-size:12px}.system{font-size:12px}.nav-contact span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://zalts-man.com/#organization",
+      "name": "Zaltsman Media",
+      "url": "https://zalts-man.com/ru/",
+      "email": "info@zalts-man.com",
+      "telephone": "+4917676508100",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "info@zalts-man.com",
+        "telephone": "+4917676508100",
+        "availableLanguage": ["Russian", "German", "Spanish", "English"]
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Автоматизация бизнеса и AI-поддержка в Европе",
+      "serviceType": ["Автоматизация бизнес-процессов", "AI-ассистенты для бизнеса", "Автоматизация продаж", "Интеграция CRM и мессенджеров"],
+      "description": "Проектирование и внедрение автоматизации продаж, клиентской поддержки, маркетинга и операционных процессов для русскоязычного бизнеса в Европе.",
+      "provider": {"@id": "https://zalts-man.com/#organization"},
+      "areaServed": [{"@type":"Place","name":"Европа"},{"@type":"Country","name":"Германия"},{"@type":"Country","name":"Испания"}],
+      "audience": {"@type":"BusinessAudience","audienceType":"Русскоязычные предприниматели и компании в Европе"},
+      "availableChannel": {"@type":"ServiceChannel","serviceUrl":"https://zalts-man.com/ru/kontakty/","availableLanguage":["Russian","German","Spanish","English"]}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"В каких странах вы внедряете автоматизации?","acceptedAnswer":{"@type":"Answer","text":"Работаем с русскоязычными предпринимателями и компаниями в Германии, Испании и других странах Европы. Обсуждаем проект на русском языке; клиентские сценарии адаптируем под языки вашей аудитории."}},
+        {"@type":"Question","name":"Сколько стоит внедрение автоматизации?","acceptedAnswer":{"@type":"Answer","text":"Стоимость зависит от количества сценариев, каналов связи и сложности интеграции с вашими системами. После обсуждения задачи составим смету. Отдельно укажем регулярные расходы на сервисы и отправку сообщений."}},
+        {"@type":"Question","name":"Можно подключить автоматизации к существующему сайту и CRM?","acceptedAnswer":{"@type":"Answer","text":"Да. Проверим, какие данные и события доступны в ваших системах, и подключим их через API или разработаем необходимые модули. Состав интеграций согласуем до начала работ."}},
+        {"@type":"Question","name":"На каких языках будет общаться AI-ассистент?","acceptedAnswer":{"@type":"Answer","text":"Настроим общение на русском, немецком, испанском, английском или других нужных вашей компании языках. Проверим типовые запросы на каждом согласованном языке."}},
+        {"@type":"Question","name":"Как контролировать ответы AI?","acceptedAnswer":{"@type":"Answer","text":"Настроим базу знаний, правила ответов и условия передачи диалога сотруднику. Цены, наличие товаров, статусы заказов и другие изменяемые данные ассистент получает из подключённых систем."}},
+        {"@type":"Question","name":"Можно отправлять клиентам сообщения после покупки?","acceptedAnswer":{"@type":"Answer","text":"Да, если это разрешено правилами канала и условиями обработки данных. Для WhatsApp за пределами окна диалога используются одобренные шаблоны. Для рассылок настроим получение согласия и возможность отказа."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="header">
+      <a class="brand" href="https://zalts-man.com/ru/" aria-label="Zaltsman Media — главная">ZALTSMAN <small>/ MEDIA</small></a>
+      <nav class="nav" aria-label="Навигация по странице">
+        <a href="#services">Услуги</a>
+        <a href="#integrations">Интеграции</a>
+        <a href="#examples">Примеры</a>
+        <a href="#process">Этапы работы</a>
+      </nav>
+      <a class="nav-contact" href="#contact"><span>Контакты</span><i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="geography"><i class="ti ti-map-pin" aria-hidden="true"></i> Для русскоязычных предпринимателей</div>
+        <h1>Автоматизация бизнеса и AI-поддержка в Европе</h1>
+        <p>Внедряем AI-ассистентов, автоматизируем продажи, маркетинг и обслуживание клиентов. Связываем WhatsApp, Instagram, Telegram и другие каналы связи с вашим сайтом, CRM, интернет-магазином и платёжными системами.</p>
+        <div class="actions">
+          <a class="button" href="#contact">Обсудить проект <span class="circle"><i class="ti ti-arrow-right" aria-hidden="true"></i></span></a>
+          <a class="button secondary" href="#examples">Примеры автоматизаций</a>
+        </div>
+      </div>
+      <div class="hero-demo" aria-label="Пример автоматизации обработки заказа">
+        <div class="demo-window">
+          <div class="demo-top">
+            <div class="demo-icon"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></div>
+            <div><strong>Поддержка магазина</strong><small>WhatsApp</small></div>
+            <div class="demo-status"><span class="dot"></span> AI-ассистент</div>
+          </div>
+          <div class="chat">
+            <div class="bubble">Здравствуйте! Когда доставят мой заказ №2048?</div>
+            <div class="bubble ai">Добрый день! Ваш заказ уже у службы доставки. Отправляю ссылку для отслеживания.</div>
+            <div class="bubble">Спасибо!</div>
+          </div>
+          <div class="demo-event"><i class="ti ti-database" aria-hidden="true"></i><div><strong>Запрос к интернет-магазину</strong><span>Статус заказа получен из системы учёта</span></div><i class="ti ti-circle-check done" aria-hidden="true"></i></div>
+        </div>
+        <div class="demo-caption">Условный пример: AI проверяет заказ в вашей системе.</div>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="section-head center">
+      <h2 id="services-title">Что мы автоматизируем</h2>
+      <p>Подключаем отдельные сценарии или выстраиваем весь процесс: от первого обращения клиента до оплаты, доставки и повторной покупки.</p>
+    </div>
+    <div class="services">
+      <article class="service"><div class="icon"><i class="ti ti-message-chatbot" aria-hidden="true"></i></div><h3>AI-консультанты</h3><p>Отвечают на вопросы по товарам и услугам, проверяют наличие и статусы заказов. Сложные обращения передают сотруднику.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-brand-instagram" aria-hidden="true"></i></div><h3>Социальные сети</h3><p>Ответы на комментарии, Stories и сообщения. Отправка каталогов, промокодов и ответов на вопросы прямо в диалоге.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-filter" aria-hidden="true"></i></div><h3>Воронки продаж</h3><p>Автоматически выясняем потребность и бюджет клиента, подбираем предложение, собираем контакты и передаём заявку менеджеру.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-address-book" aria-hidden="true"></i></div><h3>CRM и заявки</h3><p>Создаём карточки контактов и сделок, распределяем обращения, напоминаем менеджерам о заявках и сроках.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-shopping-cart" aria-hidden="true"></i></div><h3>Интернет-магазины</h3><p>Возвращаем покупателей к незавершённым заказам, предлагаем сопутствующие товары, отправляем ссылки на оплату.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-truck-delivery" aria-hidden="true"></i></div><h3>Уведомления о заказах</h3><p>Подтверждение оплаты, информация об отправке, трек-номер, изменение сроков доставки и запрос отзыва.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-calendar-event" aria-hidden="true"></i></div><h3>Запись и бронирование</h3><p>Проверяем свободные даты, записываем на консультации, отправляем подтверждения и напоминания о визите.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-heart-handshake" aria-hidden="true"></i></div><h3>Повторные продажи</h3><p>Персональные предложения, уведомления о поступлении товаров, напоминания о продлении услуги и программы лояльности.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-messages" aria-hidden="true"></i></div><h3>Центр коммуникаций</h3><p>Объединяем переписку из подключённых каналов, назначаем ответственных, сохраняем историю и контролируем время ответа.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-route" aria-hidden="true"></i></div><h3>Внутренние процессы</h3><p>Уведомления о событиях в CRM, задачах сотрудников, неоплаченных счетах и остатках на складе. Автоматические отчёты.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-users" aria-hidden="true"></i></div><h3>Партнёрские программы</h3><p>Принимаем заявки дилеров и амбассадоров, выдаём персональные промокоды и материалы, информируем о статусе сотрудничества.</p></article>
+      <article class="service"><div class="icon"><i class="ti ti-chart-bar" aria-hidden="true"></i></div><h3>Аналитика продаж</h3><p>Отслеживаем источники заявок, конверсии, сделки и время ответа. Тестируем сценарии и передаём доступные события рекламным системам.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section diagram-section" id="integrations" aria-labelledby="integrations-title">
+  <div class="wrap diagram-layout">
+    <div class="diagram-intro">
+      <h2 id="integrations-title">Интеграция с вашим сайтом, CRM и мессенджерами</h2>
+      <p>AI получает данные из действующих систем и выполняет действия по заданным правилам. Например, проверяет наличие товара, создаёт заявку или предлагает свободное время для записи.</p>
+      <p>За событиями в CRM, на складе или в магазине следят автоматические сценарии: отправляют уведомления клиентам и ставят задачи сотрудникам.</p>
+      <div class="example">
+        <strong>Актуальные данные из ваших систем</strong>
+        <p>Когда покупатель интересуется заказом, ассистент обращается к актуальным данным после проверки клиента. Менеджер получает историю обращения и продолжает работу в привычном интерфейсе.</p>
+      </div>
+    </div>
+    <div class="diagram" aria-label="Схема связей между источниками клиентов, AI, бизнес-системами и каналами коммуникации">
+      <div class="layer">
+        <h3>Источники клиентов</h3>
+        <div class="chips">
+          <span class="chip"><i class="ti ti-world" aria-hidden="true"></i>Сайт</span>
+          <span class="chip"><i class="ti ti-brand-instagram" aria-hidden="true"></i>Instagram</span>
+          <span class="chip"><i class="ti ti-brand-facebook" aria-hidden="true"></i>Facebook</span>
+          <span class="chip"><i class="ti ti-brand-tiktok" aria-hidden="true"></i>TikTok</span>
+          <span class="chip"><i class="ti ti-qrcode" aria-hidden="true"></i>QR-коды</span>
+          <span class="chip"><i class="ti ti-ad" aria-hidden="true"></i>Реклама</span>
+        </div>
+      </div>
+      <div class="connector" aria-hidden="true"><span aria-hidden="true">↓</span></div>
+      <div class="engine">
+        <i class="ti ti-sparkles" aria-hidden="true"></i>
+        <h3>AI и автоматизация</h3>
+        <p>Диалоги · Квалификация · Персонализация · Продажи</p>
+      </div>
+      <div class="connector" aria-hidden="true"><span aria-hidden="true">↕</span></div>
+      <div class="systems">
+        <div class="system"><i class="ti ti-database" aria-hidden="true"></i><span>CRM</span></div>
+        <div class="system"><i class="ti ti-shopping-bag" aria-hidden="true"></i><span>Интернет-<wbr>магазин</span></div>
+        <div class="system"><i class="ti ti-calendar" aria-hidden="true"></i><span>Бронирование</span></div>
+        <div class="system"><i class="ti ti-credit-card" aria-hidden="true"></i><span>Платёжная система</span></div>
+        <div class="system"><i class="ti ti-package" aria-hidden="true"></i><span>Склад и логистика</span></div>
+        <div class="system"><i class="ti ti-chart-line" aria-hidden="true"></i><span>Аналитика</span></div>
+      </div>
+      <div class="connector" aria-hidden="true"><span aria-hidden="true">↕</span></div>
+      <div class="layer">
+        <h3>Каналы коммуникации</h3>
+        <div class="chips">
+          <span class="chip"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i>WhatsApp</span>
+          <span class="chip"><i class="ti ti-brand-instagram" aria-hidden="true"></i>Instagram Direct</span>
+          <span class="chip"><i class="ti ti-brand-messenger" aria-hidden="true"></i>Messenger</span>
+          <span class="chip"><i class="ti ti-brand-telegram" aria-hidden="true"></i>Telegram</span>
+          <span class="chip"><i class="ti ti-mail" aria-hidden="true"></i>Email</span>
+          <span class="chip"><i class="ti ti-message" aria-hidden="true"></i>SMS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section examples" id="examples" aria-labelledby="examples-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="examples-title">Примеры автоматизации по отраслям</h2>
+      <p>Условные сценарии на основе задач интернет-магазинов, агентств недвижимости, отелей и компаний сферы услуг.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Отрасль">
+      <button class="tab" id="tab-store" role="tab" aria-selected="true" aria-controls="panel-store">Интернет-магазины</button>
+      <button class="tab" id="tab-realty" role="tab" aria-selected="false" aria-controls="panel-realty" tabindex="-1">Недвижимость</button>
+      <button class="tab" id="tab-hotel" role="tab" aria-selected="false" aria-controls="panel-hotel" tabindex="-1">Отели и апартаменты</button>
+      <button class="tab" id="tab-services" role="tab" aria-selected="false" aria-controls="panel-services" tabindex="-1">Сфера услуг</button>
+      <button class="tab" id="tab-education" role="tab" aria-selected="false" aria-controls="panel-education" tabindex="-1">Образование</button>
+    </div>
+    <div class="tabpanel" id="panel-store" role="tabpanel" aria-labelledby="tab-store" tabindex="0">
+      <div class="scenario-head"><h3>Продажа товара из Instagram</h3><p>Покупатель увидел товар в Reels и хочет узнать цену. Ведём его от комментария до оформления заказа.</p></div>
+      <div class="flow">
+        <div class="flow-step"><i class="ti ti-brand-instagram" aria-hidden="true"></i><strong>Комментарий к публикации</strong><p>Клиент пишет «цена» и получает сообщение со ссылкой или предложением продолжить диалог.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-message-chatbot" aria-hidden="true"></i><strong>Консультация</strong><p>Ассистент уточняет предпочтения, проверяет наличие и предлагает подходящий товар.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-shopping-bag" aria-hidden="true"></i><strong>Заказ и оплата</strong><p>Покупатель получает ссылку на оформление заказа. После оплаты система отправляет подтверждение.</p></div>
+      </div>
+      <p class="scenario-result"><i class="ti ti-circle-check" aria-hidden="true"></i> Менеджер подключается, когда нужна персональная консультация.</p>
+    </div>
+    <div class="tabpanel" id="panel-realty" role="tabpanel" aria-labelledby="tab-realty" tabindex="0">
+      <div class="scenario-head"><h3>Подбор недвижимости в Испании</h3><p>Покупатель обращается в агентство через рекламу или WhatsApp. До разговора с агентом собираем параметры поиска.</p></div>
+      <div class="flow">
+        <div class="flow-step"><i class="ti ti-message" aria-hidden="true"></i><strong>Запрос клиента</strong><p>Ассистент уточняет город, бюджет, число спален, сроки покупки и цель приобретения.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-home-search" aria-hidden="true"></i><strong>Подбор объектов</strong><p>Система ищет доступные объекты в каталоге и отправляет ссылки на подходящие предложения.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-calendar-event" aria-hidden="true"></i><strong>Заявка агенту</strong><p>В CRM появляются контакты, критерии поиска и выбранные объекты. Агент договаривается о просмотре.</p></div>
+      </div>
+      <p class="scenario-result"><i class="ti ti-circle-check" aria-hidden="true"></i> Агент начинает разговор с конкретного запроса клиента, а параметры поиска уже сохранены.</p>
+    </div>
+    <div class="tabpanel" id="panel-hotel" role="tabpanel" aria-labelledby="tab-hotel" tabindex="0">
+      <div class="scenario-head"><h3>Бронирование и заселение</h3><p>Гость пишет в WhatsApp и спрашивает, есть ли свободные апартаменты на нужные даты.</p></div>
+      <div class="flow">
+        <div class="flow-step"><i class="ti ti-calendar" aria-hidden="true"></i><strong>Даты и гости</strong><p>AI уточняет даты проживания и количество гостей, проверяет доступность в системе бронирования.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-credit-card" aria-hidden="true"></i><strong>Подтверждение</strong><p>Гость выбирает вариант и получает ссылку на бронирование или предоплату.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-key" aria-hidden="true"></i><strong>Сопровождение</strong><p>Перед заездом приходит инструкция по заселению, после выезда — запрос отзыва.</p></div>
+      </div>
+      <p class="scenario-result"><i class="ti ti-circle-check" aria-hidden="true"></i> Сотрудник видит подтверждённое бронирование и обращения гостей в общей системе.</p>
+    </div>
+    <div class="tabpanel" id="panel-services" role="tabpanel" aria-labelledby="tab-services" tabindex="0">
+      <div class="scenario-head"><h3>Заявка на консультацию или услугу</h3><p>Например, клиенту нужна помощь с переездом, оформлением документов или расчётом стоимости работ.</p></div>
+      <div class="flow">
+        <div class="flow-step"><i class="ti ti-message-question" aria-hidden="true"></i><strong>Уточнение задачи</strong><p>Ассистент задаёт вопросы, выясняет сроки и необходимые детали. При необходимости запрашивает материалы.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-address-book" aria-hidden="true"></i><strong>Карточка клиента</strong><p>В CRM создаётся заявка с ответами клиента и назначается сотрудник нужного направления.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-calendar-event" aria-hidden="true"></i><strong>Встреча и сопровождение</strong><p>Система помогает согласовать время и напоминает о встрече. После неё сообщает о следующих шагах.</p></div>
+      </div>
+      <p class="scenario-result"><i class="ti ti-circle-check" aria-hidden="true"></i> Менеджер получает заполненную заявку, готовую к обработке.</p>
+    </div>
+    <div class="tabpanel" id="panel-education" role="tabpanel" aria-labelledby="tab-education" tabindex="0">
+      <div class="scenario-head"><h3>Запись на курс и сопровождение ученика</h3><p>Потенциальный ученик интересуется программой обучения в социальных сетях.</p></div>
+      <div class="flow">
+        <div class="flow-step"><i class="ti ti-school" aria-hidden="true"></i><strong>Подбор программы</strong><p>Ассистент рассказывает об условиях обучения и помогает выбрать курс по целям и опыту ученика.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-credit-card" aria-hidden="true"></i><strong>Регистрация</strong><p>Собирает данные для заявки, отправляет ссылку на оплату и записывает ученика в систему обучения.</p></div>
+        <div class="flow-arrow" aria-hidden="true"><i class="ti ti-arrow-right"></i></div>
+        <div class="flow-step"><i class="ti ti-bell" aria-hidden="true"></i><strong>Учебные уведомления</strong><p>Напоминает о занятиях и новых материалах, подсказывает, как связаться с куратором.</p></div>
+      </div>
+      <p class="scenario-result"><i class="ti ti-circle-check" aria-hidden="true"></i> Администратор занимается вопросами учеников, требующими участия человека.</p>
+    </div>
+  </div>
+</section>
+<section class="section" id="process" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="process-title">Как мы внедряем автоматизации</h2>
+      <p>Начинаем с задач, на которые у ваших сотрудников уходит время каждый день. До разработки согласуем состав работ, стоимость и критерии проверки.</p>
+    </div>
+    <div class="process">
+      <article class="process-card"><span class="step">01</span><h3>Аудит процессов</h3><p>Разбираем обращения клиентов, путь заявки, CRM и работу сотрудников. Определяем, что поручить автоматизации.</p><span class="result">Результат: список задач и приоритетов.</span></article>
+      <article class="process-card"><span class="step">02</span><h3>Проектирование</h3><p>Готовим сценарии диалогов, правила действий, структуру данных и перечень интеграций.</p><span class="result">Результат: схема, смета и план внедрения.</span></article>
+      <article class="process-card"><span class="step">03</span><h3>Разработка и тесты</h3><p>Подключаем системы, создаём недостающие модули, проверяем типовые запросы и обработку ошибок.</p><span class="result">Результат: рабочие сценарии по согласованному плану.</span></article>
+      <article class="process-card"><span class="step">04</span><h3>Запуск и поддержка</h3><p>Обучаем сотрудников, следим за доставкой сообщений, корректностью данных и работой интеграций.</p><span class="result">Результат: управляемая система с возможностью развития.</span></article>
+    </div>
+    <div class="expertise">
+      <div>
+        <h3>Разрабатываем системы под задачи бизнеса</h3>
+        <p>Работаем с русскоязычными предпринимателями в Европе, в том числе в Германии и Испании. Объединяем разработку сайтов, интернет-магазинов, CRM и AI-инструментов в одном проекте. Если у вашей системы нет готовой интеграции, разработаем её при наличии технического доступа.</p>
+      </div>
+      <div class="expertise-list" aria-label="Другие услуги Zaltsman Media">
+        <a href="https://zalts-man.com/ru/sozdanie-sajtov-v-germanii/">Разработка сайтов и интернет-магазинов <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a href="https://zalts-man.com/ru/razrabotka-personalnoy-crm/">Разработка CRM-систем <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a href="https://zalts-man.com/ru/work/">Наши проекты <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section faq-section" aria-labelledby="faq-title">
+  <div class="wrap faq-layout">
+    <div class="section-head">
+      <h2 id="faq-title">Вопросы об автоматизации бизнеса</h2>
+      <p>Стоимость, подключение существующих систем и ограничения каналов связи.</p>
+    </div>
+    <div class="faq">
+      <details><summary>В каких странах вы внедряете автоматизации?</summary><p>Работаем с русскоязычными предпринимателями и компаниями в Германии, Испании и других странах Европы. Обсуждаем проект на русском языке; клиентские сценарии адаптируем под языки вашей аудитории.</p></details>
+      <details open><summary>Сколько стоит внедрение автоматизации?</summary><p>Стоимость зависит от количества сценариев, каналов связи и сложности интеграции с вашими системами. После обсуждения задачи составим смету. Отдельно укажем регулярные расходы на сервисы и отправку сообщений.</p></details>
+      <details><summary>Можно подключить автоматизации к существующему сайту и CRM?</summary><p>Да. Проверим, какие данные и события доступны в ваших системах, и подключим их через API или разработаем необходимые модули. Состав интеграций согласуем до начала работ.</p></details>
+      <details><summary>На каких языках будет общаться AI-ассистент?</summary><p>Настроим общение на русском, немецком, испанском, английском или других нужных вашей компании языках. Проверим типовые запросы на каждом согласованном языке.</p></details>
+      <details><summary>Как контролировать ответы AI?</summary><p>Настроим базу знаний, правила ответов и условия передачи диалога сотруднику. Цены, наличие товаров, статусы заказов и другие изменяемые данные ассистент получает из подключённых систем.</p></details>
+      <details><summary>Можно отправлять клиентам сообщения после покупки?</summary><p>Да, если это разрешено правилами канала и условиями обработки данных. Для WhatsApp за пределами окна диалога используются одобренные шаблоны. Для рассылок настроим получение согласия и возможность отказа.</p></details>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 id="contact-title">Обсудим автоматизацию вашего бизнеса</h2>
+      <p>Расскажите, чем занимается ваша компания, какие системы вы используете и что хотите автоматизировать. Предложим сценарии и оценим объём разработки.</p>
+      <div class="actions"><a class="button" href="mailto:info@zalts-man.com?subject=Автоматизация%20бизнеса">Написать нам <span class="circle"><i class="ti ti-arrow-right" aria-hidden="true"></i></span></a></div>
+    </div>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:info@zalts-man.com"><i class="ti ti-mail" aria-hidden="true"></i><div><span>Электронная почта</span><strong>info@zalts-man.com</strong></div><i class="ti ti-arrow-up-right arrow" aria-hidden="true"></i></a>
+      <a class="contact-link" href="tel:+4917676508100"><i class="ti ti-phone" aria-hidden="true"></i><div><span>Германия</span><strong>+49 176 765 081 00</strong></div><i class="ti ti-arrow-up-right arrow" aria-hidden="true"></i></a>
+      <a class="contact-link" href="tel:+34635797365"><i class="ti ti-phone" aria-hidden="true"></i><div><span>Испания</span><strong>+34 635 797 365</strong></div><i class="ti ti-arrow-up-right arrow" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="https://zalts-man.com/ru/" aria-label="Zaltsman Media — главная">ZALTSMAN <small>/ MEDIA</small></a>
+    <span>© Zaltsman Media</span>
+    <div class="footer-links"><a href="https://zalts-man.com/ru/kontakty/">Контакты</a><a href="https://zalts-man.com/de/impressum/">Impressum</a></div>
+  </div>
+</footer>
+<script>
+(() => {
+  const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+  if (!tabs.length) return;
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  function select(index, focus = false) {
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+      panels[i].hidden = i !== index;
+    });
+    if (focus) tabs[index].focus();
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(i));
+    tab.addEventListener('keydown', (event) => {
+      let next;
+      if (event.key === 'ArrowRight') next = (i + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') next = (i + tabs.length - 1) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      select(next, true);
+    });
+  });
+  select(0);
+})();
+</script>
+</body>
+</html>
